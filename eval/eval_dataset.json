@@ -1,0 +1,100 @@
+[
+  {
+    "external_id": "eval-01",
+    "title": "The behavior of red foxes in autumn woodlands",
+    "body": "Red foxes adapt effortlessly to autumn forest clearings, hunting rodents at dusk with orange fur blending into fallen leaves.",
+    "expected_filename": "red_fox_01.jpg",
+    "expected_subject": "red fox"
+  },
+  {
+    "external_id": "eval-02",
+    "title": "Tracking Vulpes vulpes through winter snow",
+    "body": "When deep winter snow covers the meadow, Vulpes vulpes relies on acute hearing to pounce beneath the frozen crust.",
+    "expected_filename": "red_fox_02.jpg",
+    "expected_subject": "red fox"
+  },
+  {
+    "external_id": "eval-03",
+    "title": "Foraging habits of wild fox species along the riverbank",
+    "body": "Along a quiet riverbank, a wild fox patrols grassy edges for frogs, insects, and small mammals.",
+    "expected_filename": "red_fox_07.jpg",
+    "expected_subject": "red fox"
+  },
+  {
+    "external_id": "eval-04",
+    "title": "Pack hunting strategy of the gray wolf in autumn",
+    "body": "Canis lupus coordinates across autumn timberlands, unlike solitary red foxes, relying on pack endurance.",
+    "expected_filename": "gray_wolf_01.jpg",
+    "expected_subject": "gray wolf"
+  },
+  {
+    "external_id": "eval-05",
+    "title": "Surviving deep winter snow as a gray wolf pack",
+    "body": "Gray wolves travel single-file across deep winter snow trails to conserve energy during harsh northern winters.",
+    "expected_filename": "gray_wolf_02.jpg",
+    "expected_subject": "gray wolf"
+  },
+  {
+    "external_id": "eval-06",
+    "title": "Training a domestic dog outdoors in the meadow",
+    "body": "A friendly domestic dog thrives on daily recall practice across an open green meadow.",
+    "expected_filename": "domestic_dog_01.jpg",
+    "expected_subject": "domestic dog"
+  },
+  {
+    "external_id": "eval-07",
+    "title": "Winter coat care for your domestic dog in snow",
+    "body": "Before letting your dog play in fresh winter snow, check paws and insulating coat health.",
+    "expected_filename": "domestic_dog_02.jpg",
+    "expected_subject": "domestic dog"
+  },
+  {
+    "external_id": "eval-08",
+    "title": "Brown bear salmon fishing along the riverbank",
+    "body": "Ursus arctos gathers along shallow riverbank rapids every summer to build fat reserves.",
+    "expected_filename": "brown_bear_01.jpg",
+    "expected_subject": "brown bear"
+  },
+  {
+    "external_id": "eval-09",
+    "title": "Autumn hyperphagia in the brown bear",
+    "body": "During autumn, brown bears forage continuously across berry-rich woodland slopes before hibernation.",
+    "expected_filename": "brown_bear_02.jpg",
+    "expected_subject": "brown bear"
+  },
+  {
+    "external_id": "eval-10",
+    "title": "White-tailed deer grazing in open meadow habitats",
+    "body": "At dawn, white-tailed deer browse tender shoots across quiet woodland meadow clearings.",
+    "expected_filename": "white_tailed_deer_01.jpg",
+    "expected_subject": "white-tailed deer"
+  },
+  {
+    "external_id": "eval-11",
+    "title": "Antler growth cycles of deer in winter snow",
+    "body": "Adult stags shed antlers as winter snow settles across northern forest habitats.",
+    "expected_filename": "white_tailed_deer_04.jpg",
+    "expected_subject": "white-tailed deer"
+  },
+  {
+    "external_id": "eval-12",
+    "title": "Capturing misty forest landscape photography at sunrise",
+    "body": "Golden sunrise light cutting through misty pine trees and distant mountain ridges creates depth.",
+    "expected_filename": "forest_landscape_01.jpg",
+    "expected_subject": "forest landscape"
+  },
+  {
+    "external_id": "eval-13",
+    "title": "Quantum computing error correction on superconducting microchips",
+    "body": "Cryogenic server racks and fault-tolerant quantum computing architectures scale surface codes across qubits.",
+    "expected_filename": null,
+    "expected_subject": null
+  },
+  {
+    "external_id": "eval-14",
+    "title": "Wild yeast fermentation for artisan sourdough bread",
+    "body": "Baking crusty sourdough bread requires balancing hydration, starter activity, and oven spring in the kitchen.",
+    "expected_filename": null,
+    "expected_subject": null
+  }
+]

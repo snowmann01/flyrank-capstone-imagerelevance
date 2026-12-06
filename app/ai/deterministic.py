@@ -48,6 +48,15 @@ CONCEPT_LEXICON: Dict[str, List[Tuple[int, float]]] = {
     "blurry": [(24, 0.80)],
     "unclear": [(24, 0.80)],
     "abstract": [(24, 0.80)],
+    "autumn": [(12, 0.65), (3, 0.25)],
+    "winter": [(13, 0.65)],
+    "snow": [(13, 0.65)],
+    "riverbank": [(14, 0.65)],
+    "meadow": [(15, 0.65)],
+    "sunrise": [(11, 0.55)],
+    "den": [(19, 0.65)],
+    "night": [(22, 0.65)],
+    "mossy": [(23, 0.65)],
 }
 
 VISION_PROFILES: Dict[str, VisionMetadata] = {
@@ -128,11 +137,21 @@ class DeterministicAIProvider:
         jitter = ((digest % 7) - 3) * 0.01
         conf = max(0.15, min(0.99, round(profile.confidence + jitter, 2)))
 
+        attrs = list(profile.attributes)
+        caption = profile.caption
+        context_tags = ("autumn", "winter", "snow", "riverbank", "meadow", "sunrise", "den", "night", "mossy")
+        matched_ctx = [kw for kw in context_tags if kw in hint]
+        if matched_ctx:
+            for kw in matched_ctx:
+                if kw not in attrs and len(attrs) < 10:
+                    attrs.append(kw)
+            caption = f"{profile.caption} near {' and '.join(matched_ctx)}"
+
         metadata = VisionMetadata(
             subject=profile.subject,
             category=profile.category,
-            attributes=list(profile.attributes),
-            caption=profile.caption,
+            attributes=attrs,
+            caption=caption,
             confidence=conf,
         )
         return VisionResult(

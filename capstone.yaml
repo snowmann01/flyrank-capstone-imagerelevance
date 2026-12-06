@@ -1,0 +1,27 @@
+name: flyrank-capstone-imagerelevance
+track: backend
+capstone: ai-image-matching-engine
+language: python
+framework: fastapi
+
+base_url: http://localhost:8000
+
+run: docker compose up --build -d
+seed: python scripts/seed.py
+eval: python eval/run_eval.py
+test: pytest -v
+
+endpoints:
+  health: GET /health
+  ingest_images: POST /images/ingest
+  list_images: GET /images
+  start_batch_job: POST /jobs/vision-batch
+  job_status: GET /jobs/{job_id}
+  create_post: POST /posts
+  match_post_images: GET /posts/{post_id}/images
+  force_match_check: POST /posts/{post_id}/match-check
+  list_reviews: GET /reviews
+  approve_suggestion: POST /reviews/{suggestion_id}/approve
+  reject_suggestion: POST /reviews/{suggestion_id}/reject
+  cost_logs: GET /costs
+  cost_summary: GET /costs/summary
