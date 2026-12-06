@@ -1,0 +1,33 @@
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local downloaded corpus images (keep manifest.json, ignore large binary downloads if > few MB)
+corpus/images/*.jpg
+corpus/images/*.jpeg
+corpus/images/*.png
+!corpus/images/.gitkeep
+
+# Local SQLite fallback DB
+*.db
+*.sqlite3
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
